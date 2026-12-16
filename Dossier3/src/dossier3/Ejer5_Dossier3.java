@@ -10,10 +10,16 @@ import java.util.Scanner;
  *
  * @author Ángel Daniel Rodríguez Reyes
  */
-public class Factorial {
+public class Ejer5_Dossier3 {
 /*
     
-    */  
+    */ 
+/**
+ * La función calcula el factorial del numero que le llega, mediante un bucle
+ * siendo el propio numero, el límite de este
+ * @param num
+ * @return devuelve el resultado del factorial en un entero
+ */
     public static int factorial(int num){
         int factorial = 1;
         for (int i = num; i > 1; i--) {
